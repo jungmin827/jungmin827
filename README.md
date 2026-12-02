@@ -15,7 +15,6 @@
 
 **💻 Language & Framework**<br/>
 <img src="https://skillicons.dev/icons?i=python,fastapi,ts,react,java,spring" alt="Python, FastAPI, TypeScript, React, Java, Spring" height="40" />&nbsp;
-<img src="https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white" alt="Jinja2" />
 
 **🗄️ Database**<br/>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" height="40" />&nbsp;
